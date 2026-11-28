@@ -5,11 +5,11 @@ require("dotenv").config();
 module.exports = {
     clientOptions: {
         clientToken: process.env.CLIENT_TOKEN || "", // Your bot's token
-        clientId: process.env.CLIENT_ID || "", // Your bot's id
+        clientId: process.env.CLIENT_ID || "1575589331580625128", // Your bot's id
         devId: process.env.DEV_ID?.split(",") || [""], // Your user id(s) for development purposes
-        devGuild: process.env.DEV_GUILD?.split(",") || [""], // Your guild id(s) for development purposes
+        devGuild: process.env.DEV_GUILD?.split(",") || ["1570548142774951996"], // Your guild id(s) for development purposes
         mongoUri: process.env.MONGO_URI || "", // Your MongoDB URI
-        embedColor: process.env.EMBED_COLOR || "", // Your embed hex code
+        embedColor: process.env.EMBED_COLOR || "#5865F2", // Your embed hex code
     },
 
     spotify: {
@@ -66,8 +66,8 @@ module.exports = {
 }
 
 /**
-  * Aria Melody Source Code
-  * Author : Juna
-  * Inspired by Lunox, Sudhan's music bot, Riffy music bot, etc...
-  * Feel free to edit this source code, but please leave some credit for the author
+- Aria Melody Source Code
+- Author : Juna
+- Inspired by Lunox, Sudhan's music bot, Riffy music bot, etc...
+- Feel free to edit this source code, but please leave some credit for the author
   */
